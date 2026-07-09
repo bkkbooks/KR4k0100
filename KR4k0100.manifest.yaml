@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR4k0100/v1
+canonical_location: https://kanripo.org/bkk/KR4k0100/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0100_000.yaml, hash: 'sha256:6df168581d7534e1a78f8ef9b8517901bc1e38fea191169cff1c9f5154469f7e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0100_000.markers.yaml, hash: 'sha256:a47e9c3f51843759d3db6c02293d7781d86ad4ffc3dfec671211148129c3eed8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0100_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 14964
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 東坡詩話
+  identifiers:
+    krp: KR4k0100
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0100.xml
+  edition:
+    short: bkk
+hash: sha256:4160195af235906de5fc56973c6780b6e37a52f456b7206d08fe0ab2e4e672ce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
