@@ -7,7 +7,7 @@ assets:
   parts:
   - {seq: 0, filename: KR4k0100_000.yaml, hash: 'sha256:6df168581d7534e1a78f8ef9b8517901bc1e38fea191169cff1c9f5154469f7e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4k0100_000.markers.yaml, hash: 'sha256:a47e9c3f51843759d3db6c02293d7781d86ad4ffc3dfec671211148129c3eed8'}
+  - {seq: 0, role: markers, filename: assets/KR4k0100_000.markers.yaml, hash: 'sha256:e6e8bc43b86dc86f8a9b8e83b9fd08ad5ac946034e93dc93b96356e802e89fb6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -30,7 +30,7 @@ metadata:
     path: data/tls/KR4k0100.xml
   edition:
     short: bkk
-hash: sha256:4160195af235906de5fc56973c6780b6e37a52f456b7206d08fe0ab2e4e672ce
+hash: sha256:7cacd71bf06e41055a96f689a257325ec37fa3d5ae0ae9550642e9660963f438
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
